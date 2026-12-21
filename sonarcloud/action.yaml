@@ -180,7 +180,7 @@ runs:
         EODS
 
     - name: 'SonarCloud Scan'
-      uses: 'SonarSource/sonarqube-scan-action@v8'
+      uses: 'SonarSource/sonarqube-scan-action@v9'
       env:
         SONAR_TOKEN: ${{ inputs.sonar_token }}
         GITHUB_TOKEN: ${{ inputs.github_token }}
